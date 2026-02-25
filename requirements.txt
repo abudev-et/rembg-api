@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+gunicorn
+rembg
+onnxruntime
+pillow
+numpy
+opencv-python
+python-multipart
+requests
+psutil
